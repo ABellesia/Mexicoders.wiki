@@ -1,4 +1,4 @@
-# Documentar un proyeto: ¿cómo y por qué?
+# Documentar un proyecto: ¿cómo y por qué?
 ## Descripción breve
 Documentar es parte escencial de cualquier proyecto, por lo que todo programador o desarrollador de software debería aprender a hacerlo.
 
